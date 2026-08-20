@@ -1,0 +1,14 @@
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\obj\Debug\net10.0\ConsoleApp59.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\obj\Debug\net10.0\ConsoleApp59.AssemblyInfoInputs.cache
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\obj\Debug\net10.0\ConsoleApp59.AssemblyInfo.cs
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\obj\Debug\net10.0\ConsoleApp59.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\bin\Debug\net10.0\ConsoleApp59.exe
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\bin\Debug\net10.0\ConsoleApp59.deps.json
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\bin\Debug\net10.0\ConsoleApp59.runtimeconfig.json
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\bin\Debug\net10.0\ConsoleApp59.dll
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\bin\Debug\net10.0\ConsoleApp59.pdb
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\obj\Debug\net10.0\ConsoleApp59.dll
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\obj\Debug\net10.0\refint\ConsoleApp59.dll
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\obj\Debug\net10.0\ConsoleApp59.pdb
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\obj\Debug\net10.0\ConsoleApp59.genruntimeconfig.cache
+C:\Users\lenovo\source\repos\ConsoleApp59\ConsoleApp59\obj\Debug\net10.0\ref\ConsoleApp59.dll
